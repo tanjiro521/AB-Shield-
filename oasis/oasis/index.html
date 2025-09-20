@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resist-AI Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo"><img src="logo.png" alt="Ab shield Logo"></a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="patient/index.html" class="nav-link active">Patient Dashboard</a></li>
+                <li class="nav-item"><a href="resistance flow/index.html" class="nav-link">Flow Map</a></li>
+                <li class="nav-item"><a href="medcompo/index.html" class="nav-link">Med-Compo</a></li>
+                <li class="nav-item"><a href="gamex/index.html" class="nav-link">Challenges</a></li>
+                <li class="nav-item"><a href="gamex/index.html" class="nav-link">Explanable AI</a></li>
+                <li class="nav-item nav-login"><a href="ai/index.html" title="Login"><img src="login-icon.png" alt="Login"></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header>
+            <h1>AI Antibiotic Resistance Dashboard</h1>
+            <p>Smarter Prescriptions. Better Outcomes.</p>
+        </header>
+
+        <div class="main-grid">
+            <main>
+                <div class="search-panel">
+                    <h2>Clinical Decision Support</h2>
+                    <div class="search-box">
+                        <input type="text" id="patientIdInput" placeholder="Enter Patient ID (e.g., P001, P002)">
+                        <button id="searchBtn" title="Search">🔎</button>
+                        <button id="voiceBtn" title="Voice Assistant">🎤</button>
+                    </div>
+                </div>
+
+                <div id="results-panel" class="hidden">
+                    <div class="patient-info">
+                        <h3>Patient Details</h3>
+                        <p><strong>ID:</strong> <span id="patient-id"></span></p>
+                        <p><strong>Age:</strong> <span id="patient-age"></span></p>
+                        <p><strong>Ward:</strong> <span id="patient-ward"></span></p>
+                        <p><strong>Suspected Pathogen:</strong> <em id="patient-pathogen"></em></p>
+                        <button class="genome-btn">🧬 Explore Microbial Genome</button>
+                    </div>
+
+                    <div class="recommendations">
+                        <h3>Treatment Recommendations</h3>
+                        <table id="recommendations-table">
+                           </table>
+                    </div>
+
+                    <div id="xai-panel" class="hidden">
+                        </div>
+
+                    <div class="what-if-panel">
+                        <h4>🧪 Predictive "What If" Scenario</h4>
+                        <p>Test a treatment before prescribing.</p>
+                        <div class="what-if-controls">
+                            <select id="whatIfSelect"></select>
+                            <button id="runScenarioBtn">Run Scenario</button>
+                        </div>
+                        <div id="whatIfResult" class="hidden"></div>
+                    </div>
+                </div>
+                 <div id="error-panel" class="hidden">
+                    <p>Patient ID not found. Please try again.</p>
+                </div>
+            </main>
+            
+            <aside>
+                <div class="flow-map-panel">
+                    <h3>Infection Hotspot Map</h3>
+                    <div class="map-placeholder">
+                        <div class="dot icu-dot" style="top: 20%; left: 30%;"></div>
+                        <div class="dot er-dot" style="top: 60%; left: 50%;"></div>
+                        <div class="dot gen-dot" style="top: 35%; left: 70%;"></div>
+                        <p>Real-time visualization of resistant strain movements</p>
+                    </div>
+                </div>
+
+                <div class="challenge-panel">
+                    <h3>Gamified Clinical Challenge</h3>
+                    <p>Sharpen your prescribing skills in a simulated outbreak.</p>
+                    <button class="challenge-btn">Start New Challenge</button>
+                </div>
+            </aside>
+        </div>
+
+
+        <footer>
+            <p>we are working on it</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
